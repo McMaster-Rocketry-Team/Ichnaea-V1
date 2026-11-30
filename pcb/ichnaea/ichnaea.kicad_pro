@@ -470,7 +470,6 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
-      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -662,7 +661,7 @@
         "uuid": "bf758fad-20d5-4793-96fd-204c44428c52"
       }
     ],
-    "used_designators": "#PWR1-86,L1-2,C1,C3-37,FB1-4,IC1-2,#FLG11,R2-14,U1-7,NT1,RBOOT1,X1,CN1-5,USB1,D1,J1",
+    "used_designators": "U2-3,U8,#PWR13-14,#PWR54,#PWR75-77,#PWR91-98,FB5,R14",
     "variants": []
   },
   "sheets": [

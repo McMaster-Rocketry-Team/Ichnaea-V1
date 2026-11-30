@@ -5529,15 +5529,25 @@
 		)
 		(uuid "fa069095-170d-4fda-a1f6-ed42eb67d7e5")
 	)
-	(label "TX_MOSI"
-		(at 163.83 69.85 0)
+	(label "SCK"
+		(at 163.83 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "0a85be21-1a5d-46f2-9633-acaf5e38ff1c")
+		(uuid "00bc4f10-b367-4ead-a2c8-2b83cb116cb8")
+	)
+	(label "+VBAT"
+		(at 231.14 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0c2d4bc6-70f4-49a8-9dc4-de5fbdbad0a5")
 	)
 	(label "RX_RESET"
 		(at 231.14 34.29 180)
@@ -5550,7 +5560,7 @@
 		(uuid "11d9bbea-a724-4699-8a36-a18108e4571c")
 	)
 	(label "TX_BUSY"
-		(at 231.14 78.74 180)
+		(at 229.87 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5558,6 +5568,16 @@
 			(justify right bottom)
 		)
 		(uuid "11ece3fa-88cb-4866-b7af-fa4513c0170a")
+	)
+	(label "CS"
+		(at 163.83 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1358ba61-a056-4617-b8f7-1ca689e302a9")
 	)
 	(label "GPS_RXD"
 		(at 163.83 130.81 0)
@@ -5579,18 +5599,8 @@
 		)
 		(uuid "2633323e-fb16-4299-9c7f-de47b1be8d0d")
 	)
-	(label "RX_CSN"
-		(at 118.11 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "29302c25-84f3-4473-b78e-72697e8bd8ff")
-	)
 	(label "GPS_TX"
-		(at 231.14 54.61 180)
+		(at 231.14 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5598,6 +5608,16 @@
 			(justify right bottom)
 		)
 		(uuid "3b933bea-f370-46fb-96b7-01befc7763ae")
+	)
+	(label "CS"
+		(at 231.14 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3da0186e-4a25-4d60-83dc-53167fcd1286")
 	)
 	(label "TX_TXEN"
 		(at 163.83 59.69 0)
@@ -5610,7 +5630,7 @@
 		(uuid "4069f1b0-e50d-4f23-9ca5-6f75d21cea1f")
 	)
 	(label "GPS_PPS"
-		(at 231.14 57.15 180)
+		(at 231.14 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5619,25 +5639,25 @@
 		)
 		(uuid "41827137-e097-45a9-aa7e-eacae36f9d04")
 	)
-	(label "RX_CSN"
-		(at 231.14 41.91 180)
+	(label "MOSI"
+		(at 163.83 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "4496ba1c-71ac-49ad-a68a-60385f3fd32a")
+		(uuid "46d26574-a1b6-43fa-b821-0d1f0e3bf5b8")
 	)
-	(label "TX_SCK"
-		(at 231.14 66.04 180)
+	(label "MISO"
+		(at 231.14 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "5bd8f561-0442-46bf-8c58-143f8eef11be")
+		(uuid "5b498f30-31f5-417b-bc49-31da2aa37de6")
 	)
 	(label "DN"
 		(at 163.83 80.01 0)
@@ -5649,16 +5669,6 @@
 		)
 		(uuid "5d1901b0-3c2f-4ca5-b400-46eb7d2fa206")
 	)
-	(label "RX_MISO"
-		(at 118.11 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5e99778a-ba35-4e3c-909d-3e989717afe3")
-	)
 	(label "SWDCLK"
 		(at 254 149.86 180)
 		(effects
@@ -5669,8 +5679,28 @@
 		)
 		(uuid "6a386a09-133f-4278-b48c-18d765ebc0c5")
 	)
+	(label "PS"
+		(at 231.14 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b6e0e5d-6eb3-4aa2-ad0b-455240b2dad9")
+	)
+	(label "MISO"
+		(at 163.83 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7616308f-1c7b-4774-a9c6-a78f932c068e")
+	)
 	(label "TX_TXEN"
-		(at 231.14 63.5 180)
+		(at 231.14 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5689,8 +5719,18 @@
 		)
 		(uuid "7af5d2ac-9697-4be0-843b-1576f4f3f984")
 	)
+	(label "MOSI"
+		(at 231.14 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8271b814-3175-4a57-9fc3-82a7b6f3e4f1")
+	)
 	(label "GPS_RXD"
-		(at 231.14 52.07 180)
+		(at 231.14 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5708,76 +5748,6 @@
 			(justify left bottom)
 		)
 		(uuid "8f845f61-6ce6-407a-a6e6-9f089111d787")
-	)
-	(label "RX_SCK"
-		(at 118.11 102.87 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "905151dc-b98d-4c6a-9e74-866a833f1f75")
-	)
-	(label "RX_MOSI"
-		(at 118.11 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "924a14a9-c4a1-462c-a6aa-1a7f34875660")
-	)
-	(label "TX_MISO"
-		(at 231.14 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "96c79389-fdd9-411c-b512-c3a9d0e4f05b")
-	)
-	(label "RX_MOSI"
-		(at 231.14 36.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "98a618ea-64e6-4ae1-85de-b7f1c6cb4816")
-	)
-	(label "RX_SCK"
-		(at 231.14 31.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "997c2d54-c8f9-4d4e-a630-ef3e16555ef4")
-	)
-	(label "TX_CS"
-		(at 163.83 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae31dd29-cf84-4d30-9438-67ff29c39eac")
-	)
-	(label "TX_MISO"
-		(at 163.83 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae9c191b-43ec-4807-af7b-b4ffa243e36e")
 	)
 	(label "GPS_PPS"
 		(at 163.83 90.17 0)
@@ -5819,6 +5789,16 @@
 		)
 		(uuid "d0c1d27f-9f00-47e1-899b-ced0826298f6")
 	)
+	(label "SCK"
+		(at 231.14 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d61bc678-5baf-4a9b-9fb3-8fc54f13e575")
+	)
 	(label "RX_RESET"
 		(at 118.11 97.79 180)
 		(effects
@@ -5830,7 +5810,7 @@
 		(uuid "d9f1f2fa-84d5-4703-9636-0e452393a1b0")
 	)
 	(label "TX_nRST"
-		(at 231.14 68.58 180)
+		(at 231.14 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5848,26 +5828,6 @@
 			(justify left bottom)
 		)
 		(uuid "e2cdfd81-c441-49f8-a62d-c26e329956bc")
-	)
-	(label "TX_MOSI"
-		(at 231.14 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e408b8fe-298e-4f57-8966-f436fa56db2d")
-	)
-	(label "TX_CS"
-		(at 231.14 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e5429e73-4619-4401-8bff-4923d939b56f")
 	)
 	(label "+VBAT"
 		(at 66.04 137.16 0)
@@ -5888,16 +5848,6 @@
 			(justify left bottom)
 		)
 		(uuid "e7b95a2d-f407-4939-81dd-500667905a47")
-	)
-	(label "TX_SCK"
-		(at 163.83 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e8c86801-48da-4cdd-b983-21a76e08f78e")
 	)
 	(label "nRST"
 		(at 254 139.7 180)
@@ -5920,7 +5870,7 @@
 		(uuid "fafd201c-4e25-4f92-9f8a-602683966ab5")
 	)
 	(label "TX_DIO"
-		(at 231.14 76.2 180)
+		(at 229.87 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5928,16 +5878,6 @@
 			(justify right bottom)
 		)
 		(uuid "fafd55a3-7352-4a4a-a04b-a06c540d290b")
-	)
-	(label "RX_MISO"
-		(at 231.14 39.37 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fbae33dd-0c9e-4f13-a803-ab6cc80bd447")
 	)
 	(label "TX_DIO"
 		(at 163.83 173.99 0)
@@ -10230,7 +10170,7 @@
 			)
 		)
 		(pin "GPS_PPS" input
-			(at 231.14 57.15 180)
+			(at 231.14 45.72 180)
 			(uuid "c2d1837a-34ae-409a-9d01-6d97bf63f0dc")
 			(effects
 				(font
@@ -10240,7 +10180,7 @@
 			)
 		)
 		(pin "GPS_RXD" input
-			(at 231.14 52.07 180)
+			(at 231.14 40.64 180)
 			(uuid "b97c19cd-9292-4593-9fc4-fc5179399dce")
 			(effects
 				(font
@@ -10250,38 +10190,8 @@
 			)
 		)
 		(pin "GPS_TXD" input
-			(at 231.14 54.61 180)
+			(at 231.14 43.18 180)
 			(uuid "86dbea6c-e236-4f73-8804-fa79771f1dfc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "RX_CSN" input
-			(at 231.14 41.91 180)
-			(uuid "65e9e74e-998f-4b7c-8214-8d4654743ae6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "RX_MISO" output
-			(at 231.14 39.37 180)
-			(uuid "793a30a1-b29c-4837-977f-4ec1e3ab5f8f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "RX_MOSI" input
-			(at 231.14 36.83 180)
-			(uuid "191a883d-4ec5-42fe-b918-3bb44f5531c2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10299,18 +10209,8 @@
 				(justify left)
 			)
 		)
-		(pin "RX_SCK" input
-			(at 231.14 31.75 180)
-			(uuid "cc8ac38d-c8fc-45a8-a282-26efd1a76949")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "TX_BUSY" input
-			(at 231.14 78.74 180)
+			(at 231.14 59.69 180)
 			(uuid "72acb322-c8f7-4868-9050-c0f57c6000ff")
 			(effects
 				(font
@@ -10319,18 +10219,8 @@
 				(justify left)
 			)
 		)
-		(pin "TX_CS" input
-			(at 231.14 81.28 180)
-			(uuid "34be980e-9b0f-4042-aefa-3644472b79e2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "TX_DIO1" input
-			(at 231.14 76.2 180)
+			(at 231.14 57.15 180)
 			(uuid "911c546a-d594-4760-85c0-de2a72f62340")
 			(effects
 				(font
@@ -10339,28 +10229,8 @@
 				(justify left)
 			)
 		)
-		(pin "TX_MISO" input
-			(at 231.14 73.66 180)
-			(uuid "06000fd0-c9c6-4361-b761-90374e92884c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "TX_MOSI" output
-			(at 231.14 71.12 180)
-			(uuid "09ad9b6f-252f-4c8b-828d-85353de86618")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "TX_nRST" input
-			(at 231.14 68.58 180)
+			(at 231.14 54.61 180)
 			(uuid "b2b78ea4-e428-4df4-8ab0-4213a0db351b")
 			(effects
 				(font
@@ -10369,9 +10239,9 @@
 				(justify left)
 			)
 		)
-		(pin "TX_SCK" input
-			(at 231.14 66.04 180)
-			(uuid "bc986e46-71db-4212-a38e-05b74a3a1318")
+		(pin "TX_TXEN" input
+			(at 231.14 52.07 180)
+			(uuid "a0e9fd3d-8c48-40df-8c80-574668745cc6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10379,9 +10249,39 @@
 				(justify left)
 			)
 		)
-		(pin "TX_TXEN" input
-			(at 231.14 63.5 180)
-			(uuid "a0e9fd3d-8c48-40df-8c80-574668745cc6")
+		(pin "CS" input
+			(at 231.14 67.31 180)
+			(uuid "48c2e5de-6f52-4538-a8da-f0c2092f147b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI" input
+			(at 231.14 69.85 180)
+			(uuid "2895bbba-3909-405e-a272-c4e3a9534ebd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK" input
+			(at 231.14 74.93 180)
+			(uuid "4c866094-3e8a-4091-b880-0c2569c45d67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO" output
+			(at 231.14 72.39 180)
+			(uuid "7a95370f-5d55-458c-b6f4-40b6688f8eb3")
 			(effects
 				(font
 					(size 1.27 1.27)
