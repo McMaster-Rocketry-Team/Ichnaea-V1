@@ -6150,7 +6150,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a94.pdf"
 			(at 99.1412 111.5975 0)
 			(hide yes)
 			(show_name no)
@@ -8707,7 +8707,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a94.pdf"
 			(at 87.63 162.56 0)
 			(hide yes)
 			(show_name no)
