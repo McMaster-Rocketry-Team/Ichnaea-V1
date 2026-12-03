@@ -3641,7 +3641,7 @@
 		)
 		(uuid "323648c8-32f4-4900-8903-d1b65c311b73")
 	)
-	(label "GPS_TX"
+	(label "GPS_TXD"
 		(at 198.12 40.64 180)
 		(effects
 			(font
