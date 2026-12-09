@@ -2314,145 +2314,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3.3V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3.3V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3.3V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3.3VA"
 			(power global)
 			(pin_numbers
@@ -2983,6 +2844,14 @@
 		(color 0 0 0 0)
 		(uuid "fb01da7d-c1d0-49ee-aa29-e0c5fd411c29")
 	)
+	(no_connect
+		(at 151.13 85.09)
+		(uuid "6b7b9b69-464a-4d6b-a3db-05783ca9b6d8")
+	)
+	(no_connect
+		(at 151.13 97.79)
+		(uuid "f01423a4-c1da-4506-b8c1-459064978901")
+	)
 	(wire
 		(pts
 			(xy 72.39 43.18) (xy 85.09 43.18)
@@ -3255,7 +3124,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 43.18) (xy 72.39 43.18)
+			(xy 60.96 43.18) (xy 72.39 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3325,7 +3194,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 50.8) (xy 72.39 50.8)
+			(xy 60.96 50.8) (xy 72.39 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3362,16 +3231,6 @@
 			(type default)
 		)
 		(uuid "d59e297d-19c4-4f3d-a7c7-c6a4c5e5d110")
-	)
-	(wire
-		(pts
-			(xy 210.82 144.78) (xy 220.98 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d67b4a8e-0082-4857-9ceb-326bbb21a88e")
 	)
 	(wire
 		(pts
@@ -3553,6 +3412,16 @@
 		)
 		(uuid "066e8719-0d1f-4b70-b7b3-ab13e3c29e81")
 	)
+	(label "STM_3.3V"
+		(at 60.96 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c2597f1-74b4-473f-9f18-79a0fcc6e6a6")
+	)
 	(label "+VBAT"
 		(at 198.12 93.98 180)
 		(effects
@@ -3643,6 +3512,16 @@
 		)
 		(uuid "323648c8-32f4-4900-8903-d1b65c311b73")
 	)
+	(label "STLink_3.3V"
+		(at 220.98 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "391a0282-87ef-471e-acbc-7078cce45dca")
+	)
 	(label "GPS_TXD"
 		(at 198.12 40.64 180)
 		(effects
@@ -3732,6 +3611,16 @@
 			(justify left bottom)
 		)
 		(uuid "5d1901b0-3c2f-4ca5-b400-46eb7d2fa206")
+	)
+	(label "STLink_3.3V"
+		(at 198.12 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5e36a62e-a482-4832-aada-63322fb08d56")
 	)
 	(label "SWCLK"
 		(at 220.98 147.32 180)
@@ -3842,6 +3731,16 @@
 			(justify left bottom)
 		)
 		(uuid "bf896c4e-8267-4f75-b59c-0acb632e6955")
+	)
+	(label "STM_3.3V"
+		(at 198.12 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c4e11752-676f-4187-bb03-0b0f63a52901")
 	)
 	(label "TX_nRST"
 		(at 125.73 92.71 180)
@@ -4455,7 +4354,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 67.31 50.8 0)
+		(at 60.96 50.8 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4467,7 +4366,7 @@
 		(fields_autoplaced yes)
 		(uuid "39c58be9-8f51-47c5-a7cd-4b07e4ea46ff")
 		(property "Reference" "#PWR065"
-			(at 67.31 57.15 0)
+			(at 60.96 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +4377,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 55.88 0)
+			(at 60.96 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4488,7 +4387,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 50.8 0)
+			(at 60.96 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4499,7 +4398,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 50.8 0)
+			(at 60.96 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4510,7 +4409,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 67.31 50.8 0)
+			(at 60.96 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5305,85 +5204,6 @@
 			(project "ichnaea"
 				(path "/bf758fad-20d5-4793-96fd-204c44428c52"
 					(reference "C34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 210.82 144.78 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "999fec1b-6a4d-4874-831a-4fb823a29c80")
-		(property "Reference" "#PWR079"
-			(at 214.63 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 207.01 144.7799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 210.82 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "63269019-8ffd-4e73-ad71-6fbfeaba72db")
-		)
-		(instances
-			(project "ichnaea"
-				(path "/bf758fad-20d5-4793-96fd-204c44428c52"
-					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -6638,85 +6458,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 67.31 43.18 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e28022ca-32cf-4026-8998-f4c9cd690989")
-		(property "Reference" "#PWR064"
-			(at 67.31 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 67.31 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 67.31 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "764bb9d1-9312-41a5-bcda-230466eb39a6")
-		)
-		(instances
-			(project "ichnaea"
-				(path "/bf758fad-20d5-4793-96fd-204c44428c52"
-					(reference "#PWR064")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 138.43 110.49 0)
 		(unit 1)
@@ -7043,7 +6784,7 @@
 	)
 	(sheet
 		(at 198.12 88.9)
-		(size 27.94 8.89)
+		(size 27.94 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7069,7 +6810,7 @@
 			)
 		)
 		(property "Sheetfile" "PowerSupply.kicad_sch"
-			(at 198.12 98.3746 0)
+			(at 198.12 104.7246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7092,6 +6833,26 @@
 		(pin "+VBAT" output
 			(at 198.12 93.98 180)
 			(uuid "b78ae223-72c5-4309-8306-d25ae3f36cfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STM_3.3V" output
+			(at 198.12 99.06 180)
+			(uuid "7840e0e4-d489-49ff-a402-4b9906c41b97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STLink_3.3V" input
+			(at 198.12 96.52 180)
+			(uuid "0dcb34fc-1902-4c41-a0d7-30b5ae00c17a")
 			(effects
 				(font
 					(size 1.27 1.27)
