@@ -1,0 +1,4 @@
+CompileFlags:
+  Add:
+    - -I/home/rafael/University/Rocketry/Ichnaea-V1/src/sx1302_hal/libloragw/inc
+    - -I/home/rafael/University/Rocketry/Ichnaea-V1/src/sx1302_hal/libloragw/src
